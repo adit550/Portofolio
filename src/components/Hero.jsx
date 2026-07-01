@@ -31,8 +31,8 @@ function Hero() {
                   <span>Lihat Projek</span>
                 </a>
                 <a
-                  href="/CV_Adhitya_Putra_Mahendra.pdf"
-                  download="CV_Adhitya_Putra_Mahendra.pdf"
+                  href="/CV Adhitya Putra Mahendra.docx"
+                  download="CV Adhitya Putra Mahendra.docx"
                   className="hero-cta hero-cta-secondary"
                 >
                   <span>Download CV</span>
